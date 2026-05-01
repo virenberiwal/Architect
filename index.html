@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vakra Studio</title>
+
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="logo">Vakra</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <h1 class="reveal">Fluid Interiors.<br/>Rooted Design.</h1>
+    <p class="reveal">We shape spaces through curves, light, and material.</p>
+  </div>
+
+  <!-- curved divider -->
+  <svg class="curve" viewBox="0 0 1440 200">
+    <path d="M0,100 C300,200 1100,0 1440,100 L1440,200 L0,200 Z"></path>
+  </svg>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <h2 class="reveal">Philosophy</h2>
+  <p class="reveal">
+    Inspired by Indian spatial sensibilities, Vakra Studio designs interiors
+    that flow — soft edges, tactile materials, and emotional depth.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <h2 class="reveal">Selected Work</h2>
+
+  <div class="projects-grid">
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"/>
+      <div class="overlay">
+        <h3>Delhi Residence</h3>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6"/>
+      <div class="overlay">
+        <h3>Jaipur Cafe</h3>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"/>
+      <div class="overlay">
+        <h3>Gurgaon Studio</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <h2 class="reveal">Let’s Build</h2>
+
+  <form id="form">
+    <input placeholder="Name" required/>
+    <input placeholder="Email" required/>
+    <textarea placeholder="Tell us about your project"></textarea>
+    <button>Submit</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Vakra Studio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
